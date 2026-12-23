@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <title>Neon Snake</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ARCADE CLASSIC</p>
+        <h1>Neon Snake<span>.</span></h1>
+      </div>
+      <div class="best-score">BEST <strong id="bestScore">0</strong></div>
+    </header>
+
+    <section class="game-card" aria-label="Snake game">
+      <div class="stats">
+        <div><span>SCORE</span><strong id="score">0</strong></div>
+        <div><span>LEVEL</span><strong id="level">1</strong></div>
+        <div><span>STATUS</span><strong id="status">READY</strong></div>
+      </div>
+      <div class="board-wrap">
+        <canvas id="game" width="600" height="600" aria-label="Snake game board"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="overlay-panel">
+            <div class="play-icon">▶</div>
+            <h2 id="overlayTitle">Ready to play?</h2>
+            <p id="overlayText">Eat the glowing food. Don't hit the walls or yourself.</p>
+            <button id="startBtn">Start game</button>
+          </div>
+        </div>
+      </div>
+      <div class="game-footer">
+        <p><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move</p>
+        <button class="text-button" id="pauseBtn">Pause</button>
+      </div>
+    </section>
+
+    <section class="bottom-row">
+      <div class="tip"><span class="tip-dot"></span><div><strong>Quick tip</strong><p>Plan your turns ahead as your snake gets longer.</p></div></div>
+      <button class="restart-btn" id="restartBtn">↻ Restart</button>
+    </section>
+    <p class="mobile-note">On mobile, use the directional pad below the board.</p>
+    <div class="dpad" aria-label="Touch controls">
+      <button data-dir="up" class="up">↑</button>
+      <button data-dir="left">←</button><button data-dir="down">↓</button><button data-dir="right">→</button>
+    </div>
+    <footer>BUILT FOR THE HIGH SCORE <span>✦</span></footer>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
